@@ -1,0 +1,19 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* El body debe ocupar todo el ancho normal */
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: #f5f7f2;   /* fondo tipo campo */
+  color: #1b1b1b;
+  min-height: 100vh;
+}
+
+/* Root debe ser full width */
+#root {
+  width: 100%;
+}
